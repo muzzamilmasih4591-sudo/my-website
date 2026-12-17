@@ -1,0 +1,299 @@
+/* universal style */
+* {
+    box-sizing: border-box;
+}
+/* Body style */
+body {
+    background-color: #1E293B;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Poppins', 'Segoe UI';
+}
+/* All a tag styles */
+a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+/* All Lists Tags Here */
+ul {
+    list-style-type: none;
+}
+/* Here is Heading is Start */
+header {
+    position: fixed;
+    background-color: #1E293B;
+    border-bottom: 1px solid #334155;
+    width: 100%;
+    top:0;
+    left:0;
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    align-items: flex-start;
+    align-items: center;
+    z-index: 1000;
+}
+/* Header Container  */
+header .header-container {
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+}
+
+/* Header Container btn */
+.header-container .header-btn {
+    background-color: transparent;
+    width: 95px;
+    height: 40px;
+    color: #CBD5E1;
+    border-radius: 8px;
+    text-align: center;
+    align-content: center;
+}
+
+/* Logo Styles Here  */
+#logo {
+    font-size: 24px;
+    color: #F8FAFC;
+}
+
+#header-contact-btn {
+    background-color: #38BDF8;
+    color: #0F172A;
+}
+
+/* Header Style End Here */
+
+/* Main Body start Here  */
+#intro {
+    background-color: #0F172A;
+    width: 100%;
+    margin-top: 80px;
+    line-height: 1.1;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+/* Style of Welcom.. */
+#main-heading {
+    font-size: 24px;
+    line-height: 1.5;
+    color: #38BDF8;
+    width: 600px;
+}
+#main-heading #main-strong {
+    font-size: 3rem;
+    color: #F8FAFC;
+}
+#second-strong {
+    color: #94A3B8;
+}
+
+/* Buttons Style */
+#intro .link-of-main {
+    display: flex;
+    gap: 30px;
+}
+
+/* Main body Btn */
+
+.link-of-main .link-of-btn {
+    width: 100px;
+    height: 40px;
+    color: #0F172A;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+#btn1 {
+    background-color: #38BDF8;
+}
+#btn2 {
+    background-color: transparent;
+    border: 1px solid #38BDF8;
+    color: #38BDF8;
+}
+
+.left-main-container {
+    padding: 20px 10px 40px 80px;
+}
+
+#main-img-right-container {
+    margin-left: auto;
+    width: 520px;
+    height: auto;
+}
+#main-img-right-container img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    -webkit-mask-image: linear-gradient(to left, black 50%, transparent 100%);
+    mask-image: linear-gradient(to left, black 50%, transparent 100%);
+}
+/* Section One End Here */
+
+/* Image Sections Start here */
+.image-section {
+    text-align: center;
+    color: white;
+    background-color: #1E293B;
+    width: 100%;
+    border-top: 1px solid #334155;
+}
+
+.image-section h1 {
+    margin: 20px 0 16px 0;
+}
+
+/* image Style Of Second Section Start here */
+.img-container {
+    padding: 20px 10px 20px 10px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    object-fit: cover;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 100px;
+}
+
+.img-container > div {
+  flex: 1;
+  min-width: 0;
+}
+
+/* image Tag Style Here */
+
+.img-container .image-of-works{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #CBD5E1;
+    object-fit: cover;
+    border: 1px solid #334155;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.image-of-works img {
+    height: 380px;
+}
+
+#image-of-work1 {
+    object-fit: cover;
+}
+/* Second Sections End here  */
+
+/* Skill And Tools Style start here  */
+.Skill-tools {
+    width: 100%;
+    margin-top: 50px;
+    padding: 0 20px 20px 50px;
+    background-color: #0F172A;
+    color: #94A3B8;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+#heading-of-skills {
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+
+}
+/* Skill And Tools Strong are Here */
+#left-paras-of-skills {
+    font-size: 20px;
+    font-weight: 300;
+    color: #F8FAFC;
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    line-height: 1.7;
+}
+
+/* Skill-Tools Lists Here  */
+
+.skills-list  ul {
+    display: flex;
+    flex-flow: row wrap;
+    font-size: 16px;
+    font-weight: 500;
+    gap: 20px;
+    column-gap: 40px;
+    row-gap: 30px;
+}
+
+.skills-list li {
+    width: 100px;
+    height: 40px;
+    background-color: #1E293B;
+    border: 1px solid #334155;
+    color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+/* Skill-Lsit Class Here */
+.skills-list {
+    width: 500px;
+    margin-left: auto;
+}
+/* Second Section End Here  */
+/* Third Section Start Here  */
+
+.third-section {
+    width: 100%;
+    background-color: #1E293B;
+    border-top: 3px solid #334155;
+    padding: 20px;
+}
+
+#header-for-aboutme {
+    text-align: center;
+    color: #F8FAFC;
+    margin-bottom: 16px;
+}
+
+.third-section #para-aboutme {
+    font-size: 18px;
+    margin-left: 30px;
+    line-height: 1.7;
+    color: #94A3B8;
+    padding: 10px 30px 10px 30px;
+}
+/* Third Section style End Here  */
+
+/* Footer Style Start  */
+footer {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    background-color: #0F172A;
+    border-top: 1px solid #334155;
+    justify-content: center;
+    align-items: center;
+    color: #94A3B8;
+    gap: 50px;
+}
+
+#links-of-footer {
+    display: flex;
+    gap: 10px;
+}
+
+#links-of-footer  a{
+    color: #94A3B8;
+    font-size: 14px;
+}
