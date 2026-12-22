@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.about-section1 {
+    background-color: #0F172A;
+    border-bottom: 2px #0F172A solid;
+    width: 100%;
+    height: auto;
+    margin-top: 80px;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: flex-start;
+    padding: 30px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: white;
+    margin-right: 20px;
+    border: 3px solid #38BDF8;
+    overflow: hidden;
+}
+
+.profile-img image {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+.profile-text {
+    line-height: 1.6;
+    color: #F8FAFC;
+}
+.profile-text strong {
+    color: #38BDF8;
+    font-size: 20px;
+    font-weight: 400px;
+}
+
+.profile-text p {
+    color: #CBD5E1;
+}
+
+.profile-btn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.btn-aboutsection-1 {
+    width: 100px;
+    height: 40px;
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 8px;
+    background-color: #0EA5E9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#btn-about-contact {
+    background-color: transparent;
+    border: 1px #38BDF8 solid;
+}
+/* About Section 1 End Here */
+
+.about-section2 {
+    width: 100%;
+    background-color: #1E293B;
+    height: auto;
+    padding: 30px;
+    gap: 10px;
+    display: flex;
+    flex-flow: column wrap;
+    min-height: auto;
+}
+
+.about-section2 h1 {
+    color: #F8FAFC;
+    flex: 1 1 auto;
+}
+
+.about-section2 p {
+    color: #bcbcbc;
+    line-height: 1.4;
+    font-size: 20px;
+    font-weight: 400;
+}
+/* About-Section2 End Here */
+
+.about-section3 {
+    width: 100%;
+    background-color: #0F172A;
+    margin-top: 40px;
+    padding: 30px;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+}
+
+.about-section3 h2 {
+    color: #F8FAFC;
+    flex: 1 1 auto;
+}
+
+#card-jounary {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 10px;
+    gap: 40px;
+}
+
+.progress-card {
+    border-radius: 10px;
+    border: 2px #334155 solid;
+    background-color: #1E293B;
+    display: flex;
+    min-height: 150px;
+    flex-flow: column wrap;
+    gap: 20px;
+    line-height: 1.5;
+    color: #CBD5E1;
+    flex: 1 1 270px;
+}
+
+.progress-card h3 {
+    border-bottom: 2px #334155 solid;
+    color:aliceblue;
+    padding: 12px 15px 10px 15px;
+    margin: 0;
+}
+
+.progress-card p {
+    margin: 5px 20px 10px 20px;
+}
+
+/* About Section 3 End Here  */
+
+.about-section4 {
+    width: 100%;
+    background-color: #1E293B;
+    display: flex;
+    flex-flow: column wrap;
+    color: #F8FAFC;
+    padding: 30px;
+    gap: 20px;
+}
+
+#btn-cards {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    color:#0EA5E9;
+}
+
+.btn-of-skills {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+}
+
+.btn-of-skills p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #94A3B8;
+}
+
+.btn-of-skills ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.btn-of-skills li {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+}
+
+.about-section5 {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+    padding: 30px;
+    background-color: #0F172A;
+    color: white;
+}
+
+.about-section5 ul {
+    display: flex;
+    gap: 20px;
+    flex-flow: row wrap;
+}
+
+.about-section5 li {
+    background-color: #FFFFFF;
+    width: 100px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    flex: 1 1 250px;
+}
+
+.about-section5 a {
+    color: #0EA5E9;
+}
+
+@media (width: 768px) {
+    
+}

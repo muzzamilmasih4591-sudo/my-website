@@ -363,6 +363,7 @@ footer {
 
     .image-of-works img {
         height: 380px;
+        width: 100%; 
     }
 
     /* Second Section End Here  */
